@@ -1,4 +1,4 @@
-# Superconductivity Critical Temperature Prediction (PyTorch)
+﻿# Superconductivity Critical Temperature Prediction (PyTorch)
 
 Predicting the critical temperature ($T_c$, in Kelvin) of superconducting materials from 81 physical and chemical features using a Deep Neural Network built with PyTorch.
 
@@ -17,7 +17,7 @@ Predicting the critical temperature ($T_c$, in Kelvin) of superconducting materi
 
 | Model | Train MSE | Validation MSE | Test MSE | Test RMSE |
 | :--- | :---: | :---: | :---: | :---: |
-| Linear Regression Baseline | 345.23 | 353.88 | — | — |
+| Linear Regression Baseline | 345.23 | 353.88 | â€” | â€” |
 | Deep Network (`[256, 256, 128, 128]`) | 57.41 | 112.43 | **109.86** | **10.48 K** |
 
 The Deep Neural Network reduces validation error by ~68% compared to the linear baseline.
@@ -27,7 +27,7 @@ The Deep Neural Network reduces validation error by ~68% compared to the linear 
 ## How to Run
 ```bash
 pip install -r requirements.txt
-jupyter notebook train-and-tune-a-deep-neural-network.ipynb
+jupyter notebook superconductivity-tc-code.ipynb
 ```
 
 ## Future Work
