@@ -22,7 +22,7 @@ Predicting the critical temperature ($T_c$, in Kelvin) of superconducting materi
 
 The Deep Neural Network reduces validation error by ~68% compared to the linear baseline.
 
-[assets/loss.png]
+[https://github.com/zaidhashash/superconductivity-tc-pytorch/blob/main/assets/loss.png?raw=true]
 
 ## How to Run
 ```bash
