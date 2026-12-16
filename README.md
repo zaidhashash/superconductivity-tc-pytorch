@@ -22,7 +22,7 @@ Predicting the critical temperature ($T_c$, in Kelvin) of superconducting materi
 
 The Deep Neural Network reduces validation error by ~68% compared to the linear baseline.
 
-[assets/loss.png]
+![Learning Curve](assets/loss.png)
 
 ## How to Run
 ```bash
@@ -32,4 +32,5 @@ jupyter notebook superconductivity-tc-code.ipynb
 
 ## Future Work
 - Address the gap between training MSE (`57.41`) and validation MSE (`112.43`) using regularization techniques such as `Dropout`, `Weight Decay` (L2), or `Early Stopping`.
+
 
