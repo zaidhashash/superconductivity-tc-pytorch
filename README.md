@@ -32,3 +32,4 @@ jupyter notebook superconductivity-tc-code.ipynb
 
 ## Future Work
 - Address the gap between training MSE (`57.41`) and validation MSE (`112.43`) using regularization techniques such as `Dropout`, `Weight Decay` (L2), or `Early Stopping`.
+
